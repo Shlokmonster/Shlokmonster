@@ -1,30 +1,62 @@
 <svg viewBox="0 0 1100 184" width="1100" height="184" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Experience and Open Source">
+  <defs>
+    <linearGradient id="hsBgL" x1="125" y1="-3" x2="96" y2="189" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DDFF55" /><stop offset="1" stop-color="#C7F542" />
+    </linearGradient>
+    <linearGradient id="mcLg1" x1="229.82" y1="553.68" x2="229.82" y2="230.96" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8d91fe"/><stop offset="1" stop-color="#5348f6"/></linearGradient>
+    <linearGradient id="mcLg2" x1="247.15" y1="222.23" x2="379.3" y2="492.08" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8d92fa"/><stop offset="1" stop-color="#5348f6"/></linearGradient>
+    <linearGradient id="mcLg3" x1="369.73" y1="524.59" x2="512.61" y2="277.1" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8d92fa"/><stop offset="1" stop-color="#5348f6"/></linearGradient>
+    <linearGradient id="mcLg4" x1="527.94" y1="224.14" x2="527.94" y2="580.39" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8d91fe"/><stop offset="1" stop-color="#5348f6"/></linearGradient>
+  </defs>
+
   <text x="2" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" fill="#2563eb" letter-spacing="0.8">EXPERIENCE &amp; OPEN SOURCE</text>
 
   <!-- Card 1: Stealth Startup -->
   <rect x="1" y="30" width="356" height="150" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3" />
-  <text x="20" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#0f172a">Stealth Startup</text>
-  <text x="338" y="56" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#2563eb">09/2026 – 12/2026</text>
-  <text x="20" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b">Backend Developer Intern · Remote</text>
-  <text x="20" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Polygon.io caching &amp; fallback routing,</text>
-  <text x="20" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">grounded OpenAI assistant with validation,</text>
-  <text x="20" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Cashfree KYC webhooks &amp; retry queues.</text>
+  <g transform="translate(20, 40) scale(0.24)">
+    <rect width="100" height="100" rx="22" fill="#000000" />
+    <polygon points="50,16 37,35 50,40" fill="#8E9299" />
+    <polygon points="50,16 63,35 50,40" fill="#63666D" />
+    <polygon points="37,35 16,66 23,75 37,64" fill="#52555C" />
+    <polygon points="63,35 84,66 77,75 63,64" fill="#3F4248" />
+    <polygon points="37,35 50,40 37,64" fill="#7A7E85" />
+    <polygon points="63,35 50,40 63,64" fill="#5A5D64" />
+    <polygon points="50,40 37,64 50,71" fill="#8E9299" />
+    <polygon points="50,40 63,64 50,71" fill="#6B6E75" />
+  </g>
+  <text x="52" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0f172a">Stealth Startup</text>
+  <text x="338" y="56" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#2563eb">09/2026–12/2026</text>
+  <text x="20" y="83" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b">Backend Developer Intern · Remote</text>
+  <text x="20" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Polygon.io caching &amp; fallback routing,</text>
+  <text x="20" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">grounded OpenAI assistant with validation,</text>
+  <text x="20" y="147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Cashfree KYC webhooks &amp; retry queues.</text>
 
   <!-- Card 2: Handshake AI -->
   <rect x="372" y="30" width="356" height="150" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3" />
-  <text x="391" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#0f172a">Handshake AI</text>
-  <text x="709" y="56" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#64748b">2026 · Fellowship</text>
-  <text x="391" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b">AI Software Engineer &amp; Evaluator</text>
-  <text x="391" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">RLHF preference evaluations and</text>
-  <text x="391" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">sandboxed terminal audits of coding</text>
-  <text x="391" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">agents on <tspan font-weight="700" fill="#1e293b">Terminal-Bench 2.0</tspan>.</text>
+  <g transform="translate(391, 40) scale(0.14545)">
+    <rect width="165" height="165" rx="36" fill="url(#hsBgL)" />
+    <path d="M99.6 33.2L93 70.9L73.5 86.8L82.9 33.2H64L46.5 132.2H65.4L70.3 104.8L89.8 88.7L82.1 132.2H101L118.5 33.2H99.6Z" fill="#052326" />
+  </g>
+  <text x="423" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0f172a">Handshake AI</text>
+  <text x="709" y="56" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#64748b">2026 · Fellowship</text>
+  <text x="391" y="83" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b">AI Software Engineer &amp; Evaluator</text>
+  <text x="391" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">RLHF preference evaluations and</text>
+  <text x="391" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">sandboxed terminal audits of coding</text>
+  <text x="391" y="147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">agents on <tspan font-weight="700" fill="#1e293b">Terminal-Bench 2.0</tspan>.</text>
 
   <!-- Card 3: Mercor -->
   <rect x="743" y="30" width="356" height="150" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3" />
-  <text x="762" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#0f172a">Mercor</text>
-  <text x="1080" y="56" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#64748b">2026 · Contract</text>
-  <text x="762" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b">Software Engineering Writer</text>
-  <text x="762" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Deterministic SWE debugging specs,</text>
-  <text x="762" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Python/Java/JS code auditing, and</text>
-  <text x="762" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">boundary-condition verification.</text>
+  <rect x="762" y="40" width="24" height="24" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" />
+  <g transform="translate(756.27, 33.55) scale(0.04545)">
+    <path fill="url(#mcLg1)" d="m265.27,552.05l-59.06,26.09c-9.69,4.28-20.58-2.81-20.58-13.41v-260.92c0-30.76,17.73-60.58,45.21-72.72,0,0,43.17-18.95,43.17,9.82l-4.62,113.09,4.62,184.64c0,5.8-3.43,11.06-8.73,13.41Z"/>
+    <path fill="url(#mcLg2)" d="m201.59,255.25c3.62-2.72,8.76-.07,12.19,2.9,14.82,12.81,23.31,31.27,31.05,49.26,13.57,31.56,26.38,64.38,38.12,97.02,10.67,29.66,20.88,60.24,40.33,85.53,19.89,25.85,53.16,37.77,85.23,31.18,11.91-2.45,24.66-8.85,27.82-20.59,1.71-6.36.24-13.14-1.82-19.4-5.74-17.43-15.93-33.12-27.81-47.1-4.99-5.88-10.32-11.53-14.4-18.07-3.2-5.11-5.58-10.69-7.92-16.25-9.78-23.23-19.08-46.66-27.89-70.27-7.71-20.67-15.14-41.68-27.01-60.29-11.86-18.6-28.81-34.89-49.9-41.37-28.21-8.67-61.43,3.01-77.99,27.44Z"/>
+    <path fill="url(#mcLg3)" d="m573.99,253.14s-14.66.98-37.48,53.95c-7.1,16.49-12.99,38.48-23.57,66.77s-23.95,66.88-36.89,87.99c-30.07,49.04-65.06,74.14-114.56,56.46-20.33-7.26-31.97-20.84-31.97-20.84,3.82,1.86,44.06-48.9,48.1-55.18,19.54-30.43,33.35-64.03,45.46-97.98,6.25-17.53,12.53-35.88,18.39-53.86,4.9-15.06,9.61-32.29,19.62-43.69.21-.24.45-.45.68-.66,14.03-13.12,32.62-21.13,58.74-21.42,32.04-.36,53.49,28.46,53.49,28.46Z"/>
+    <path fill="url(#mcLg4)" d="m514.53,556.07l59.06,23.05c9.69,4.28,20.58-2.81,20.58-13.41v-240.32c0-60.76-29.08-95.41-64.39-100.31-22.6-3.14-50.3,1.03-68.02,21.02-2.03,2.29,46.45-3.93,46.15,139.01-.08,39.39-2.12,157.55-2.12,157.55,0,5.8,3.43,11.06,8.73,13.41Z"/>
+  </g>
+  <text x="794" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0f172a">Mercor</text>
+  <text x="1080" y="56" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#64748b">2026 · Contract</text>
+  <text x="762" y="83" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b">Software Engineering Writer</text>
+  <text x="762" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Deterministic SWE debugging specs,</text>
+  <text x="762" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Python/Java/JS code auditing, and</text>
+  <text x="762" y="147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">boundary-condition verification.</text>
 </svg>
