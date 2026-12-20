@@ -1,0 +1,30 @@
+<svg viewBox="0 0 1100 184" width="1100" height="184" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Experience and Open Source">
+  <text x="2" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" fill="#60a5fa" letter-spacing="0.8">EXPERIENCE &amp; OPEN SOURCE</text>
+
+  <!-- Card 1: Stealth Startup -->
+  <rect x="1" y="30" width="356" height="150" rx="12" fill="#111827" stroke="#2563eb" stroke-opacity="0.55" stroke-width="1.3" />
+  <text x="20" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#f8fafc">Stealth Startup</text>
+  <text x="338" y="56" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#60a5fa">09/2026 – 12/2026</text>
+  <text x="20" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#e2e8f0">Backend Developer Intern · Remote</text>
+  <text x="20" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Polygon.io caching &amp; fallback routing,</text>
+  <text x="20" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">grounded OpenAI assistant with validation,</text>
+  <text x="20" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Cashfree KYC webhooks &amp; retry queues.</text>
+
+  <!-- Card 2: Handshake AI -->
+  <rect x="372" y="30" width="356" height="150" rx="12" fill="#111827" stroke="#334155" stroke-width="1.3" />
+  <text x="391" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#f8fafc">Handshake AI</text>
+  <text x="709" y="56" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#94a3b8">2026 · Fellowship</text>
+  <text x="391" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#e2e8f0">AI Software Engineer &amp; Evaluator</text>
+  <text x="391" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">RLHF preference evaluations and</text>
+  <text x="391" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">sandboxed terminal audits of coding</text>
+  <text x="391" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">agents on <tspan font-weight="700" fill="#e2e8f0">Terminal-Bench 2.0</tspan>.</text>
+
+  <!-- Card 3: Mercor -->
+  <rect x="743" y="30" width="356" height="150" rx="12" fill="#111827" stroke="#334155" stroke-width="1.3" />
+  <text x="762" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#f8fafc">Mercor</text>
+  <text x="1080" y="56" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#94a3b8">2026 · Contract</text>
+  <text x="762" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#e2e8f0">Software Engineering Writer</text>
+  <text x="762" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Deterministic SWE debugging specs,</text>
+  <text x="762" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Python/Java/JS code auditing, and</text>
+  <text x="762" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">boundary-condition verification.</text>
+</svg>
