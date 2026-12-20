@@ -22,12 +22,12 @@
     <text x="24" y="97" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#dbeafe">AI PROCTORING · FASTAPI · DENO · POSTGRESQL RLS</text>
 
     <text x="24" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#f8fafc">
-      Server-Authoritative Exam Proctoring <tspan font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#fbbf24">(3rd · Demo Days '25)</tspan>
+      Server-Authoritative Exam Proctoring <tspan font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#fbbf24">(3rd · Demo Days '25)</tspan>
     </text>
-    <text x="24" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#94a3b8">PostgreSQL + Deno Edge Functions enforcing single-attempt exams, RLS,</text>
-    <text x="24" y="201" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#94a3b8">FastAPI/OpenCV vision pipeline, LiveKit streams, Groq AI grading,</text>
-    <text x="24" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#94a3b8">and upload-decoupled saves.</text>
-    <text x="24" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#60a5fa">PostgreSQL · Deno · Python/FastAPI · OpenCV · LiveKit · Groq AI · React 19</text>
+    <text x="24" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">PostgreSQL + Deno Edge Functions enforcing single-attempt exams, RLS,</text>
+    <text x="24" y="201" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">FastAPI/OpenCV vision pipeline, LiveKit streams, Groq AI grading,</text>
+    <text x="24" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">and upload-decoupled saves.</text>
+    <text x="24" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="700" fill="#60a5fa">PostgreSQL · Deno · FastAPI · OpenCV · LiveKit · Groq AI · React 19</text>
   </g>
   <rect x="1" y="30" width="538" height="248" rx="12" fill="none" stroke="#2563eb" stroke-opacity="0.55" stroke-width="1.3" />
 
@@ -39,10 +39,10 @@
     <text x="584" y="97" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#ede9fe">REAL-TIME LUDO · NODE.JS · SOCKET.IO · REDIS LUA</text>
 
     <text x="584" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#f8fafc">Real-Time Ludo Engine &amp; Idempotent Wallet</text>
-    <text x="584" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#94a3b8">Node.js, Express 5 &amp; Socket.IO 4 with Redis atomic Lua scripts for</text>
-    <text x="584" y="201" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#94a3b8">race-free matchmaking, crash-resilient reconnect recovery, optimistic-</text>
-    <text x="584" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#94a3b8">concurrency wallet ledger, and PostgreSQL RLS.</text>
-    <text x="584" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#a78bfa">Node.js · Express 5 · Socket.IO 4 · Redis Lua · Supabase RLS · React</text>
+    <text x="584" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Node.js, Express 5 &amp; Socket.IO 4 with Redis atomic Lua scripts for</text>
+    <text x="584" y="201" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">race-free matchmaking, crash-resilient reconnect recovery, optimistic-</text>
+    <text x="584" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">concurrency wallet ledger, and PostgreSQL RLS.</text>
+    <text x="584" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="700" fill="#a78bfa">Node.js · Express 5 · Socket.IO 4 · Redis Lua · Supabase RLS · React</text>
   </g>
   <rect x="561" y="30" width="538" height="248" rx="12" fill="none" stroke="#7c3aed" stroke-opacity="0.55" stroke-width="1.3" />
 </svg>
