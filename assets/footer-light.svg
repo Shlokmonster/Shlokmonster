@@ -1,0 +1,21 @@
+<svg viewBox="0 0 1100 64" width="1100" height="64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer wave">
+  <defs>
+    <linearGradient id="ftGradL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="50%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+    <clipPath id="ftClipL"><rect x="2" y="2" width="1096" height="58" rx="10" /></clipPath>
+  </defs>
+  <g clip-path="url(#ftClipL)">
+    <rect x="2" y="2" width="1096" height="58" fill="#fffdf7" />
+    <path d="M 0 36 Q 275 12 550 36 T 1100 30 L 1100 64 L 0 64 Z" fill="url(#ftGradL)" fill-opacity="0.16">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M 0 36 Q 275 12 550 36 T 1100 30 L 1100 64 L 0 64 Z;
+                M 0 28 Q 275 50 550 24 T 1100 38 L 1100 64 L 0 64 Z;
+                M 0 36 Q 275 12 550 36 T 1100 30 L 1100 64 L 0 64 Z" />
+    </path>
+    <text x="550" y="36" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" fill="#0f172a" letter-spacing="1.4">SHLOK KADAM · MUMBAI · SHLOKMONSTER</text>
+  </g>
+  <rect x="2" y="2" width="1096" height="58" rx="10" fill="none" stroke="#0f172a" stroke-width="2" />
+</svg>
